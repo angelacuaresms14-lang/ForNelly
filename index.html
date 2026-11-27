@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Nelly 🌷</title>
+
+<style>
+body {
+  background: #fff0f5;
+  font-family: Georgia, serif;
+  text-align: center;
+  color: #bd6685;
+  padding: 40px 15px;
+}
+
+.card {
+  background: white;
+  max-width: 380px;
+  margin: 30px auto;
+  padding: 35px 20px;
+  border-radius: 25px;
+  box-shadow: 0 5px 20px #eac5d3;
+}
+
+.flowers {
+  font-size: 35px;
+  margin: 20px;
+}
+
+h2 {
+  color: #d47d9c;
+}
+
+#message {
+  font-size: 20px;
+  line-height: 1.8;
+  min-height: 180px;
+  white-space: pre-line;
+}
+
+#cursor {
+  animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="flowers">🌷 🌸 🌷</div>
+
+<div class="card">
+  <h2>A little reminder for you ♡</h2>
+  <p id="message"></p><span id="cursor">|</span>
+  <div class="flowers">🌼 🌷 🌼</div>
+</div>
+
+<script>
+const message =
+"Hello my Nelly, I adore you.\n" +
+"Please bati wag away :( \n\n" +
+"Sleep and eat right.\n" +
+"Take care of yourself.\n" +
+"Mahal kita. ♡";
+
+let i = 0;
+
+function typeWriter() {
+  if (i < message.length) {
+    document.getElementById("message").textContent +=
+      message.charAt(i);
+    i++;
+    setTimeout(typeWriter, 90);
+  } else {
+    document.getElementById("cursor").style.display = "none";
+  }
+}
+
+setTimeout(typeWriter, 1000);
+</script>
+
+</body>
+</html>
